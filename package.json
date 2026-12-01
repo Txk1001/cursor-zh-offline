@@ -33,7 +33,7 @@
   "devDependencies": {
     "@vscode/vsce": "4.1.0",
     "jsdom": "26.1.0",
-    "markdownlint-cli2": "0.24.0",
+    "markdownlint-cli2": "0.24.2",
     "opencc-js": "1.4.1",
     "ovsx": "0.10.1"
   },
